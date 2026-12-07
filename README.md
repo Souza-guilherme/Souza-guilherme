@@ -2,10 +2,7 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img align="center" alt="streak graph" height="150" src="https://streak-stats.demolab.com?user=Souza-guilherme&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3"  />
-  <img align="center" alt="trophy graph" height="100" src="https://raw.githubusercontent.com/Souza-guilherme/Souza-guilherme/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4"  />
-</div>
+
 
 ###
 
@@ -21,8 +18,7 @@
    <img align="center" alt="C#" height="30" width="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
    <img align="center" alt="SQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
    <img align="center" alt="React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /> 
-   <img aling="center" alt="NodeJs" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" /> 
-   <img aling="center" alt="Intellij" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" />
+  
 </div> 
  <br>
  

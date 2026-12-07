@@ -1,3 +1,11 @@
+<h2 data-importer="text" align="left">Hi 👋! My name is Guilherme Souza and I'm a Developer, from Recife, Brasil</h2>
+
+##
+
+<img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+
+##
+
 <div aling="center">
    <a href="https://github.com/Souza-guilherme">
    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Souza-guilherme&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
@@ -5,9 +13,12 @@
    </a>
 </div> 
 
+##
+
 <p aling="center"> Estudante de Engenharia da Computação, na Faculdade FBV Wyden, atualmente me aprofundando no estudo de Java, Postgres, e de frameworks como TypeScript.
    Estou em constante busca de conhecimento e de novos desafios na área de tecnologia. Tenho muita vontade de aprender e aplicar esses conhecimentos adquiridos.
 
+##
    
 <div style="display: inline_block"><br>
    <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
